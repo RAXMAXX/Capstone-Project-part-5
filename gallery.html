@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+
+<body>
+
+    <center>
+
+        <h1> Anime World </h1>
+
+        <div class="carousel-container">
+            <img class="c1" src="Ryomen Sukuna.jpeg" height="500px" width="500px">
+            <img class="c1" src="Satoro.jpeg" height="500px" width="500px">
+            <img class="c1" src="Toji Zenin.jpeg" height="500px" width="500px">
+            <img class="c1" src="Yuji.jpeg" height="500px" width="500px">
+        </div>
+        <script>
+            var ind = 0;
+            fun1();
+            function fun1() {
+                var i;
+                var x = document.getElementsByClassName("c1");
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+                ind++;
+                if (ind > x.length) {
+                    ind = 1;
+                }
+                x[ind - 1].style.display = "block";
+                setTimeout(fun1, 2000);
+            }
+        </script>
+        </script>
+    </center>
+</body>
+</html>

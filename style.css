@@ -1,0 +1,70 @@
+body {
+  
+    margin:0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.topnav
+{
+    overflow: hidden;
+background-color: cornsilk;
+}
+.topnav a
+{
+    float: left;
+    color: chocolate;
+    text-align: center;
+    padding: 16px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+.topnav a:hover{
+    background-color: rgb(216, 112, 74);
+    color: rgb(216, 198, 198);
+}
+.topnav a.active{
+    background-color: burlywood;
+    color: black;
+}
+h1{
+    color: rgb(224, 104, 28);
+    background-color: rgb(235, 231, 141)                    ;
+}
+
+.pimg1{
+    position: relative;
+    opacity: 0.70;
+    height: 500px;
+    background-position:center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.pimg1{
+    background-image: url("also travel.jpeg");
+    min-height: 500px;}
+    .section-dark{
+        background-color: darkred;
+        color: white;
+    }
+    .footer{
+        background-color: black;
+        color: crimson;
+        text-align: center;
+        padding: 10px;
+        position: fixed;
+        bottom:0;
+        width: 100%;
+    }
+    body{
+    background-color: rgb(203, 107, 69);
+    font-family: cursive;
+    font-optical-sizing: auto;
+    font-style:normal;
+    }
+  
+
+        
+    
+    
+    
